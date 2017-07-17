@@ -61,5 +61,6 @@ Example:
             slickFileAttach.addFile(file);
         }
     }
-            
+         
+Example Results in Slick:   
 ![](https://raw.githubusercontent.com/slickqa/slickqa-testng/master/src/main/test/resources/results.png)
