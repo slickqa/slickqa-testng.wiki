@@ -13,14 +13,14 @@ To utilize this in your testNG tests and successfully post your results to Slick
    - Note: if you use this approach instead of extending the SlickBaseTest then the slickLog and slickFileAttach methods will not be provided to you.  You would have to implement initializing the SlickResultLogger and SlickFileAttacher objects yourself.
 
 2. Include the SlickMetaData annotation above each test method.  For example:
-    > SlickMetaData(title = "First Test",
+    SlickMetaData(title = "First Test",
         component = "First Component",
         feature = "First Feature",
         steps = {
             @Step(step = "first step that isn't different", expectation = "first step worked"),
             @Step(step = "second step", expectation = "second step worked"),
             @Step(step = "weird, a third step", expectation = "that it is all over")
-        })> 
+        })
 
 3. Pass the slick config parameters to testNG during execution.  These are the slick parameters you must pass:
    * slick.baseurl = The url to your hosted slick instance
